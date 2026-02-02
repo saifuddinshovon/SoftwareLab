@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bondor · বন্দর – Builder Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="./assets/css/mode-toggle.css" />
+
+</head>
+<body class="bondor-body">
+  <div class="landing-bg dashboard-bg">
+    <!-- HEADER (same as landing) -->
+    <header class="bondor-header">
+      <div class="logo-wrap">
+        <div class="logo-mark">⚓</div>
+        <div class="logo-text">
+          <span class="logo-main">Bondor</span>
+          <span class="logo-bn">বন্দর</span>
+        </div>
+      </div>
+
+      <!-- Added IDs so dashboard.js can attach click handlers -->
+      <nav class="bondor-nav">
+        <button class="nav-btn ghost" id="btn-my-courses">My courses</button>
+        <button class="nav-btn" id="btn-logout">Logout</button>
+        <div class="mode-toggle hidden" id="mode-toggle">
+  <button type="button" id="mode-builder">Builder</button>
+  <button type="button" id="mode-seller">Seller</button>
+</div>
+
+      </nav>
+    </header>
+
+    <!-- DASHBOARD MAIN -->
+    <main class="dashboard-shell">
+      <!-- Top welcome strip -->
+      <section class="dash-header-card">
+        <div>
+          <p class="dash-eyebrow">Builder dashboard</p>
+          <h1 class="dash-title">Welcome back to the harbor.</h1>
+          <p class="dash-sub">
+            Pick a dock to explore a business: watch courses, then grab ready-made material packs.
+          </p>
+        </div>
+        <div class="dash-stats">
+          <div class="dash-stat">
+            <span class="dash-stat-label">Active docks</span>
+            <span class="dash-stat-value">8</span>
+          </div>
+          <div class="dash-stat">
+            <span class="dash-stat-label">Courses enrolled</span>
+            <span class="dash-stat-value">3</span>
+          </div>
+          <div class="dash-stat">
+            <span class="dash-stat-label">Material packs</span>
+            <span class="dash-stat-value">5</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dock grid -->
+      <section class="dock-grid">
+        <!-- T-shirt business -->
+        <article class="dock-card">
+          <div class="dock-card-header">
+            <div class="dock-icon">👕</div>
+            <div>
+              <h2 class="dock-title">T-shirt Business</h2>
+              <p class="dock-sub">From blank tees to branded collections.</p>
+            </div>
+          </div>
+          <div class="dock-tags">
+            <span>3 courses</span>
+            <span>2 material packs</span>
+          </div>
+
+          <!-- Added data-action + data-business so dashboard.js can route -->
+          <div class="dock-actions">
+            <button class="dock-btn primary" data-action="courses" data-business="tshirt">View courses</button>
+            <button class="dock-btn ghost" data-action="materials" data-business="tshirt">View materials</button>
+          </div>
+        </article>
+
+        <!-- Candle business -->
+        <article class="dock-card">
+          <div class="dock-card-header">
+            <div class="dock-icon">🕯️</div>
+            <div>
+              <h2 class="dock-title">Candle Business</h2>
+              <p class="dock-sub">Hand-poured candles &amp; aroma brands.</p>
+            </div>
+          </div>
+          <div class="dock-tags">
+            <span>4 courses</span>
+            <span>5 material packs</span>
+          </div>
+          <div class="dock-actions">
+            <button class="dock-btn primary" data-action="courses" data-business="candle">View courses</button>
+            <button class="dock-btn ghost" data-action="materials" data-business="candle">View materials</button>
+          </div>
+        </article>
+
+        <!-- Soap business -->
+        <article class="dock-card">
+          <div class="dock-card-header">
+            <div class="dock-icon">🧼</div>
+            <div>
+              <h2 class="dock-title">Soap Business</h2>
+              <p class="dock-sub">Artisanal bars &amp; skincare lines.</p>
+            </div>
+          </div>
+          <div class="dock-tags">
+            <span>2 courses</span>
+            <span>3 material packs</span>
+          </div>
+          <div class="dock-actions">
+            <button class="dock-btn primary" data-action="courses" data-business="soap">View courses</button>
+            <button class="dock-btn ghost" data-action="materials" data-business="soap">View materials</button>
+          </div>
+        </article>
+
+        <!-- Sticker / Print-on-demand -->
+        <article class="dock-card">
+          <div class="dock-card-header">
+            <div class="dock-icon">🎨</div>
+            <div>
+              <h2 class="dock-title">Sticker &amp; Prints</h2>
+              <p class="dock-sub">Print-on-demand &amp; sticker shops.</p>
+            </div>
+          </div>
+          <div class="dock-tags">
+            <span>3 courses</span>
+            <span>1 material pack</span>
+          </div>
+          <div class="dock-actions">
+            <button class="dock-btn primary" data-action="courses" data-business="sticker">View courses</button>
+            <button class="dock-btn ghost" data-action="materials" data-business="sticker">View materials</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bondor-footer">
+      <p>Bondor · বন্দর — a sea port for makers, sellers &amp; dreamers</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/dashboard.js"></script>
+</body>
+</html>

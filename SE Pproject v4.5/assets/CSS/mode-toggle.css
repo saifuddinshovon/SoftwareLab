@@ -1,0 +1,33 @@
+/* Mode Toggle (Builder | Seller) – shows only for role="both" */
+.mode-toggle{
+  display:flex;
+  align-items:center;
+  gap:0;
+  padding:0.12rem;
+  border-radius:999px;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  backdrop-filter: blur(14px);
+}
+.mode-toggle button{
+  border:0;
+  background: transparent;
+  color:#cbd5f5;
+  padding:0.42rem 0.9rem;
+  font-size:0.85rem;
+  border-radius:999px;
+  cursor:pointer;
+  transition: filter 0.12s ease-out, transform 0.12s ease-out;
+}
+.mode-toggle button:hover{
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+.mode-toggle button.active{
+  background: linear-gradient(135deg, #22c55e, #22d3ee);
+  color:#022c22;
+  box-shadow: 0 10px 26px rgba(34, 211, 238, 0.25);
+}
+@media (max-width: 600px){
+  .mode-toggle{ display:none; }
+}

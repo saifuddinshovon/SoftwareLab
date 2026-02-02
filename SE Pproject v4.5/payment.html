@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="./assets/css/seller.css" />
+</head>
+
+<body class="bondor-body">
+<div class="landing-bg dashboard-bg">
+
+<header class="bondor-header">
+  <button class="nav-btn ghost" id="btn-back">Back</button>
+</header>
+
+<main class="dashboard-shell">
+  <section class="seller-card" id="payment-card">
+    <h1 class="dash-title">Checkout</h1>
+    <p class="dash-sub">Review your item, then pay securely with Stripe.</p>
+
+    <div id="payment-details" style="margin-top:1rem;">
+      <p>Loading product...</p>
+    </div>
+
+    <div class="dock-actions" style="margin-top:1rem;">
+      <button class="dock-btn primary" id="btn-pay">Pay with Stripe</button>
+      <button class="dock-btn ghost" id="btn-cancel">Cancel</button>
+    </div>
+
+    <p id="payment-status" class="dash-sub" style="margin-top:0.8rem;"></p>
+  </section>
+</main>
+
+</div>
+
+<script src="https://js.stripe.com/v3"></script>
+<script type="module" src="./js/payment.js"></script>
+</body>
+</html>

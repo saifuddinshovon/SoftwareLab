@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Bondor · বন্দর – Add Course</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<link rel="stylesheet" href="./assets/css/styles.css" />
+<link rel="stylesheet" href="./assets/css/seller.css" />
+</head>
+<body class="bondor-body">
+<div class="landing-bg dashboard-bg">
+
+<header class="bondor-header">
+  <div class="logo-wrap">
+    <div class="logo-mark">⚓</div>
+    <div class="logo-text">
+      <span class="logo-main">Bondor</span>
+      <span class="logo-bn">বন্দর</span>
+    </div>
+  </div>
+  <nav class="bondor-nav">
+    <button class="nav-btn ghost" onclick="history.back()">Back</button>
+    <button class="nav-btn" id="btn-logout">Logout</button>
+  </nav>
+</header>
+
+<main class="dashboard-shell">
+  <section class="dash-header-card">
+  <div>
+    <p class="dash-eyebrow">Post course</p>
+    <h1 class="dash-title">Add a new course</h1>
+    <p class="dash-sub">Add details, paste YouTube module links, then publish.</p>
+  </div>
+</section>
+
+<section class="seller-card form-card">
+<form id="course-form" class="form-grid">
+  <div class="form-group full">
+    <label>Course title</label>
+    <input id="c-title" required />
+  </div>
+
+  <div class="form-group">
+    <label>Business</label>
+    <select id="c-business" required>
+      <option value="">Select</option>
+      <option value="tshirt">T-shirt Business</option>
+      <option value="candle">Candle Business</option>
+      <option value="soap">Soap Business</option>
+      <option value="sticker">Sticker & Prints</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Price</label>
+    <input id="c-price" type="number" min="1" step="1" required />
+  </div>
+
+  <div class="form-group full">
+    <label>Description</label>
+    <textarea id="c-desc" rows="4"></textarea>
+  </div>
+
+  <div class="form-group full">
+    <label>YouTube links (one per line)</label>
+    <textarea id="c-links" rows="4"></textarea>
+  </div>
+
+  <button type="submit" class="nav-btn form-submit">Publish course</button>
+  <p id="form-msg" class="auth-message"></p>
+</form>
+</section>
+</main>
+
+<footer class="bondor-footer">
+<p>Bondor · বন্দর — a sea port for makers</p>
+</footer>
+</div>
+
+<script type="module" src="./js/coursePost.js"></script>
+</body>
+</html>

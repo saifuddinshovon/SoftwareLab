@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bondor · বন্দর – My Courses</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="./assets/css/courses-patch.css" />
+
+</head>
+<body class="bondor-body">
+  <div class="landing-bg dashboard-bg">
+
+    <header class="bondor-header">
+      <div class="logo-wrap">
+        <div class="logo-mark">⚓</div>
+        <div class="logo-text">
+          <span class="logo-main">Bondor</span>
+          <span class="logo-bn">বন্দর</span>
+        </div>
+      </div>
+
+      <nav class="bondor-nav">
+        <button class="nav-btn ghost" id="btn-back">Back</button>
+        <button class="nav-btn" id="btn-logout">Logout</button>
+      </nav>
+    </header>
+
+    <main class="dashboard-shell">
+      <section class="dash-header-card">
+        <div>
+          <p class="dash-eyebrow">My courses</p>
+          <h1 class="dash-title">Your enrolled courses</h1>
+          <p class="dash-sub">These are saved in your account. Open any module link to watch on YouTube.</p>
+        </div>
+      </section>
+
+      <section class="dock-grid" id="my-courses-grid">
+        <!-- Cards inserted by JS -->
+      </section>
+
+      <p id="page-msg" class="auth-message" style="text-align:center; margin-top:14px;"></p>
+    </main>
+
+    <footer class="bondor-footer">
+      <p>Bondor · বন্দর — a sea port for makers, sellers &amp; dreamers</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/my-courses.js"></script>
+</body>
+</html>

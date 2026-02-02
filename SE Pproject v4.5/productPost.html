@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bondor · বন্দর – Add Product</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="./assets/css/seller.css" />
+</head>
+<body class="bondor-body">
+  <div class="landing-bg dashboard-bg">
+
+    <header class="bondor-header">
+      <div class="logo-wrap">
+        <div class="logo-mark">⚓</div>
+        <div class="logo-text">
+          <span class="logo-main">Bondor</span>
+          <span class="logo-bn">বন্দর</span>
+        </div>
+      </div>
+
+      <nav class="bondor-nav">
+        <button class="nav-btn ghost" id="btn-back">Back</button>
+        <button class="nav-btn" id="btn-logout">Logout</button>
+      </nav>
+    </header>
+
+    <main class="dashboard-shell">
+      <section class="dash-header-card">
+        <div>
+          <p class="dash-eyebrow">Post product</p>
+          <h1 class="dash-title">Add a new material pack</h1>
+          <p class="dash-sub">Choose a business dock, add details, then publish.</p>
+        </div>
+      </section>
+
+      <section class="seller-card form-card">
+        <form id="product-form" class="form-grid">
+          <div class="form-group">
+            <label for="p-name">Product name</label>
+            <input id="p-name" type="text" placeholder="e.g., Candle Starter Kit" required />
+          </div>
+
+          <div class="form-group">
+            <label for="p-category">Category (Business)</label>
+            <select id="p-category" required>
+              <option value="">Select category</option>
+              <option value="tshirt">T‑shirt Business</option>
+              <option value="candle">Candle Business</option>
+              <option value="soap">Soap Business</option>
+              <option value="sticker">Sticker & Prints</option>
+            </select>
+          </div>
+
+          <div class="form-group full">
+            <label for="p-desc">Description</label>
+            <textarea id="p-desc" rows="5" placeholder="What is included in this pack?"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="p-price">Price</label>
+            <input id="p-price" type="number" step="0.01" placeholder="e.g., 1200" required />
+          </div>
+
+          <div class="form-group">
+            <label for="p-stock">Stock quantity</label>
+            <input id="p-stock" type="number" placeholder="e.g., 50" required />
+          </div>
+
+          <div class="form-group full">
+            <label>Image URLs (optional)</label>
+            <div class="url-grid">
+              <input id="img1" type="url" placeholder="https://... (image 1)" />
+              <input id="img2" type="url" placeholder="https://... (image 2)" />
+              <input id="img3" type="url" placeholder="https://... (image 3)" />
+            </div>
+            <p class="tiny-note">Later we can support real file upload via Firebase Storage.</p>
+          </div>
+
+          <button type="submit" class="nav-btn form-submit">Post Product</button>
+          <p id="form-msg" class="auth-message"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="bondor-footer">
+      <p>Bondor · বন্দর — a sea port for makers, sellers &amp; dreamers</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./js/productPost.js"></script>
+</body>
+</html>

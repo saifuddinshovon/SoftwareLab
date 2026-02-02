@@ -1,0 +1,11 @@
+.tiny-link{
+  display:inline-block;
+  padding:0.35rem 0.6rem;
+  border-radius:999px;
+  background: rgba(15,23,42,0.9);
+  border:1px solid rgba(55,65,81,0.9);
+  color:#e5e7eb;
+  font-size:0.78rem;
+  text-decoration:none;
+}
+.tiny-link:hover{ filter: brightness(1.1); transform: translateY(-1px); }

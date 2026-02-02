@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bondor · বন্দর – Seller Dashboard</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+  <link rel="stylesheet" href="./assets/css/seller.css" />
+  <link rel="stylesheet" href="./assets/css/mode-toggle.css" />
+
+</head>
+<body class="bondor-body">
+<div class="landing-bg dashboard-bg">
+
+<header class="bondor-header">
+  <div class="logo-wrap">
+    <div class="logo-mark">⚓</div>
+    <div class="logo-text">
+      <span class="logo-main">Bondor</span>
+      <span class="logo-bn">বন্দর</span>
+    </div>
+  </div>
+
+  <nav class="bondor-nav">
+    <button class="nav-btn ghost" id="btn-my-products">Products</button>
+    <button class="nav-btn ghost" id="btn-my-courses">Courses</button>
+    <a class="nav-btn ghost" href="./productPost.html">+ Add product</a>
+    <a class="nav-btn" href="./coursePost.html">+ Add course</a>
+    <button class="nav-btn" id="btn-logout">Logout</button>
+    <div class="mode-toggle hidden" id="mode-toggle">
+  <button type="button" id="mode-builder">Builder</button>
+  <button type="button" id="mode-seller">Seller</button>
+</div>
+
+  </nav>
+</header>
+
+<main class="dashboard-shell">
+
+  <!-- HERO / STATS -->
+  <section class="dash-header-card seller-hero">
+    <div>
+      <p class="dash-eyebrow">Seller dashboard</p>
+      <h1 class="dash-title">Manage your store & courses.</h1>
+      <p class="dash-sub">Sell material packs and courses to builders.</p>
+    </div>
+    <div class="dash-stats">
+      <div class="dash-stat">
+        <span class="dash-stat-label">Total earnings</span>
+        <span class="dash-stat-value">৳0</span>
+      </div>
+      <div class="dash-stat">
+        <span class="dash-stat-label">Orders</span>
+        <span class="dash-stat-value">0</span>
+      </div>
+      <div class="dash-stat">
+        <span class="dash-stat-label">Active products</span>
+        <span class="dash-stat-value" id="stat-products">0</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="seller-grid">
+
+    <!-- TRENDING (unchanged) -->
+    <section class="seller-card">
+      <h2 class="seller-card-title">Trending docks</h2>
+      <div class="trend-list">
+        <div class="trend-item"><span>T-shirt Business</span><span class="trend-growth">+45%</span></div>
+        <div class="trend-item"><span>Candle Business</span><span class="trend-growth">+32%</span></div>
+        <div class="trend-item"><span>Sticker & Prints</span><span class="trend-growth">+28%</span></div>
+        <div class="trend-item"><span>Soap Business</span><span class="trend-growth">+15%</span></div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="seller-card">
+      <h2 class="seller-card-title">My products</h2>
+      <table class="seller-table">
+        <thead>
+          <tr><th>Name</th><th>Category</th><th>Price</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="products-tbody">
+          <tr class="muted-row"><td colspan="4">Loading products…</td></tr>
+        </tbody>
+      </table>
+
+      <!-- COURSES (NEW, ADDED BELOW PRODUCTS) -->
+      <h2 class="seller-card-title" style="margin-top:1.4rem;">My courses</h2>
+      <table class="seller-table">
+        <thead>
+          <tr><th>Title</th><th>Business</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="courses-tbody">
+          <tr class="muted-row"><td colspan="3">Loading courses…</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  </section>
+</main>
+
+<footer class="bondor-footer">
+  <p>Bondor · বন্দর — a sea port for makers, sellers & dreamers</p>
+</footer>
+</div>
+
+<script type="module" src="./js/seller-dashboard.js"></script>
+</body>
+</html>
